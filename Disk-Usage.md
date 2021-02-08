@@ -2,6 +2,7 @@
 
 * Had to create the disk python program by hand to be able to pull information about disk free space.
 * The program also sees what percent of the disk is used and if it is over 75% it will start sending warnings.
+* We used checks to run the script (look at sensu check)
 
 ### Ruby
 
