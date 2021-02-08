@@ -6,6 +6,8 @@
 ### Ruby
 
 * Ruby is another option but we decided against it since windows does not natively support it.
+* It allows for a Windows Subsystem for Linux (WSL) that utilizes bash.
+* It does require Windows 10.
 * Helpful Links for Ruby:
 * [Ruby Installtion](https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/)
 * [Integrating Ruby into a Windows Environment](https://www.digitalocean.com/community/tutorials/how-to-install-ruby-and-set-up-a-local-programming-environment-on-windows-10)
