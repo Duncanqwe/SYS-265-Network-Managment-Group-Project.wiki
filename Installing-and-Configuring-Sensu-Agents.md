@@ -1,5 +1,5 @@
 **Installing and Setting up Sensu Agents**
-* Agents are supported on Ubuntu/Debian, RHEL/CentOS, Windows, and Docker._
+* Agents are supported on Ubuntu/Debian, RHEL/CentOS, Windows, and Docker.
 ### Linux
 1. Add the Sensu repository
 * `curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash`
@@ -23,3 +23,17 @@
 
 6. Keepalive Events
 * To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run sensuctl entity list
+
+### Windows
+
+1. Download the Sensu agent for Windows amd64
+* `Invoke-WebRequest https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.2.5/sensu-go-agent_6.2.5.4040_en-US.x64.msi  -OutFile "$env:userprofile\sensu-go-agent_6.2.5.4040_en-US.x64.msi"`
+
+2. Or for Windows 386
+* `Invoke-WebRequest https://s3-us-west-2.amazonaws.com/sensu.io/sensu-go/6.2.5/sensu-go-agent_6.2.5.4040_en-US.x86.msi  -OutFile "$env:userprofile\sensu-go-agent_6.2.5.4040_en-US.x86.msi"`
+
+3.Install the Sensu agent
+* `msiexec.exe /i $env:userprofile\sensu-go-agent_6.2.5.4040_en-US.x64.msi /qn`
+
+4. Or via Chocolatey
+* `choco install sensu-agent`
