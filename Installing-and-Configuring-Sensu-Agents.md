@@ -24,19 +24,4 @@
 * for a complete configuration and list of flags go [here](https://docs.sensu.io/sensu-go/latest/observability-pipeline/observe-schedule/agent/#configuration-via-flags)
 
 6. Keepalive Events
-* To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run_ sensuctl entity list
-
-7. To run an example event run the following in the events API: 
-curl -X POST \  
--H 'Content-Type: application/json' \  
--d '{  
-  "check": {  
-    "metadata": {  
-      "name": "check-mysql-status"  
-    },  
-    "status": 1,  
-    "output": "could not connect to mysql"  
-  }  
-}' \  
-http://127.0.0.1:3031/events
-* To make an ok event change the status to 0, or change the output to connected to mysql for a different event
+* To confirm that the agent is registered with Sensu and is sending keepalive events, open the entity page in the web ui or run sensuctl entity list
