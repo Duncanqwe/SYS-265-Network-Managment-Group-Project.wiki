@@ -39,3 +39,19 @@
 
 4. Or via Chocolatey
 * `choco install sensu-agent`
+
+### Configure and start
+
+1. Example agent
+* Copy the example agent config file from %ALLUSERSPROFILE%\sensu\config\agent.yml.example
+* (default: C:\ProgramData\sensu\config\agent.yml.example) to C:\ProgramData\sensu\config\agent.yml)
+* `cp C:\ProgramData\sensu\config\agent.yml.example C:\ProgramData\sensu\config\agent.yml`\
+
+2.Change to the sensu\sensu-agent\bin directory where you installed Sensu
+* `cd 'C:\Program Files\sensu\sensu-agent\bin'`
+
+3. Run the sensu-agent executable
+* `./sensu-agent.exe`
+
+4.Install and start the agent
+* `./sensu-agent service install`
