@@ -1,4 +1,10 @@
+### Python Script
+
 * Had to create the disk python program by hand to be able to pull information about disk free space.
+* The program also sees what percent of the disk is used and if it is over 75% it will start sending warnings.
+
+### Ruby
+
 * Ruby is another option but we decided against it since windows does not natively support it.
 * Helpful Links for Ruby:
 * [Ruby Installtion](https://stackify.com/install-ruby-on-windows-everything-you-need-to-get-going/)
