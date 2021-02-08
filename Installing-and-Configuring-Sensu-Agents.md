@@ -1,6 +1,6 @@
 **Installing and Setting up Sensu Agents**
 * Agents are supported on Ubuntu/Debian, RHEL/CentOS, Windows, and Docker._
-
+### Linux
 1. Add the Sensu repository
 * `curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash`
 
@@ -8,14 +8,12 @@
 * `sudo yum install sensu-go-agent`
 
 3. Configure Sensu Agent and Start it
-* Configure with sensu-agent start or an /etc/sensu/agent.yml file (recommended) 
+* Configure with sensu-agent start or an `/etc/sensu/agent.yml` file (recommended) 
 
 4. Copy the config template from the docs
 * Linux: sudo curl -L https://docs.sensu.io/sensu-go/latest/files/agent.yml -o /etc/sensu/agent.yml
-* Windows: cp C:\ProgramData\sensu\config\agent.yml.example C:\ProgramData\sensu\config\agent.yml
 * The agent.yml film can be located at:
   * Linux: /etc/sensu/agent.yml
-  * Windows: C:\ProgramData\Sensu\config\agent.yml
 * Change the "name", "namespace", "backend-url", "user", and "password" fields to represent your information.
 * NOTE: the "backend_url" field needs the "ws://" format or it will fail.
 
