@@ -1,0 +1,32 @@
+**Sensu Backend Install For Centos:**
+
+1. _Add the Sensu repository_
+* curl -s https://packagecloud.io/install/repositories/sensu/stable/script.rpm.sh | sudo bash
+
+2. _Install the sensu-go-backend package_
+* sudo yum install sensu-go-backend
+
+3. _Copy the config template from the docs_
+* sudo curl -L https://docs.sensu.io/sensu-go/latest/files/backend.yml -o /etc/sensu/backend.yml
+
+4. _Start sensu-backend using a service manager_
+* sudo service sensu-backend start
+
+5. _Verify that the backend is running_
+* service sensu-backend status
+
+6. _Set up your username and password_
+* export SENSU_BACKEND_CLUSTER_ADMIN_USERNAME=YOUR_USERNAME
+* export SENSU_BACKEND_CLUSTER_ADMIN_PASSWORD=YOUR_PASSWORD
+* sensu-backend init
+
+7. _Web Client_
+* After starting the Sensu backend, open the web UI by visiting http://localhost:3000.
+* You may need to replace localhost with the hostname or IP address where the Sensu backend is running.
+* Log in using your Sensu Creds
+* If you are using Docker and did not change adm creds you can use username admin and password P@ssw0rd!.
+* Otherwise your creds are the ones you set in step 6
+
+8. _Make sure the backend is running_
+* curl http://127.0.0.1:8080/health
+* Should output "Healthy": true
